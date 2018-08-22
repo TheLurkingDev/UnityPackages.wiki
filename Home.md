@@ -38,3 +38,6 @@ public class TerrainType : MonoBehaviour
 
 ```
 
+  * Set the value for Type in the Inspector
+  * Drag to the Project panel to create the prefab and delete from the Hierarchy panel
+
