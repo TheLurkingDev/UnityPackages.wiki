@@ -38,6 +38,12 @@ public class TerrainType : MonoBehaviour
 
 ```
 
-  * Set the value for Type in the Inspector
-  * Drag to the Project panel to create the prefab and delete from the Hierarchy panel
+    * Set the value for Type in the Inspector
+    * Drag to the Project panel to create the prefab and delete from the Hierarchy panel
 
+Set up the Prefab Tile
+* Select the Prefab Tile
+* In the Inspector, set Number of Animated to 1
+* In the Associated Prefab field, drag in the prefab created above
+* Select a sprite for Sprite 1 that will represent the Tile in the Tile Palette window
+* Drag the Prefab Tile into the Tile Palette Window
