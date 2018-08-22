@@ -10,8 +10,7 @@
 
 # Creating Prefab Tiles and Animated Prefab Tiles from the Menu
 * Add a Prefab Tile or an Animated Prefab Tile to the project via the Assets menu.
-  * Assets -> Create -> Prefab Tile
-  * or
+  * Assets -> Create -> Prefab Tile     (or)
   * Assets -> Create -> Animated Prefab Tile
 
 
