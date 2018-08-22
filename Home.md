@@ -23,4 +23,18 @@
   * Add a C# script component
 
 
+```C#
+using UnityEngine;
+
+public class TerrainType : MonoBehaviour
+{
+    public string Type;
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("You are walking on " + Type);
+    }
+}
+
+```
 
