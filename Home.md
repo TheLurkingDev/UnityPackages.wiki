@@ -13,4 +13,14 @@
   * Assets -> Create -> Prefab Tile     (or)
   * Assets -> Create -> Animated Prefab Tile
 
+### Using the Prefab Tile
+* Create a prefab
+  * Drag a sprite into the Hierarchy panel
+  * Add a Collider2D
+  * In the Collider2D component, check Is Trigger
+  * Add a Rigidbody2D
+  * In the Rigidbody2D component, set Body Type to Static
+  * Add a C# script component
+
+
 
